@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# Keep directories so whitelisted files can be tracked
+!*/
+
+# Track code and notebooks
+!*.py
+!*.ipynb
+
+# Keep the ignore file itself
+!.gitignore
